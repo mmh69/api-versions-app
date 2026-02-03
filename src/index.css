@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Outfit', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+  color: #e6e9ef;
+  background-color: #0f1116;
+
+  --color-text: #e6e9ef;
+  --color-muted: #8b92a3;
+  --color-surface: #161a22;
+  --color-border: #252a35;
+
+  --color-accent-prod: #34c759;
+  --color-accent-beta: #ff4d8d;
+  --color-accent-stage: #f5a623;
+  --color-accent-team: #5ac8fa;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
